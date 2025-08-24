@@ -3,15 +3,29 @@
     xmlns:mvc="sap.ui.core.mvc"
     xmlns="sap.m">
     <Page id="detailPage" title="Product Details">
-        <ObjectHeader
-            id="objH01"
-            title="{ProductName}"
-            number="{UnitPrice}"
-            numberUnit="{QuantityPerUnit}">
-            <attributes>
-                <ObjectAttribute id="obj01" title="Product ID" text="{ProductID}" />
-                <ObjectAttribute id="obj02" title="Supplier ID" text="{SupplierID}" />
-            </attributes>
-        </ObjectHeader>
+        <VBox id="vb01" class="sapUiSmallMargin">
+            <Label id="lblProductID" text="Product ID" />
+            <Input id="txtProductID" value="{ProductID}" editable="false" />
+
+            <Label id="labelProductName" text="Product Name" />
+            <Input id="textProductName" value="{ProductName}" editable="false" />
+
+            <Label id="labelSupplierID" text="Supplier ID" />
+            <Input id="textSupplierID" value="{SupplierID}" editable="false" />
+
+            <Label id="labelUnitPrice" text="Unit Price" />
+            <Input id="textUnitPrice" value="{UnitPrice}" editable="false" />
+
+            <Label id="labelQty" text="Quantity Per Unit" />
+            <Input id="textQty" value="{QuantityPerUnit}" editable="false" />
+        </VBox>
+        
+        <footer>
+            <Toolbar id="tb02">
+                <ToolbarSpacer id="tbs01" />
+                <Button id="btnEdit" text="Edit" icon="sap-icon://edit" type="Emphasized" press="onEditPress" />
+            </Toolbar>
+        </footer>
+
     </Page>
 </mvc:View>

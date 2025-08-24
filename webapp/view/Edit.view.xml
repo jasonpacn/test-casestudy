@@ -1,0 +1,25 @@
+
+<mvc:View controllerName="sapips.training.odata.controller.Edit"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+    <Page id="editPage" title="Edit Product">
+        <VBox id="vbEdit" class="sapUiSmallMargin">
+            <Label id="lbl01" text="Product ID" />
+            <Input id="txt01" value="{ProductID}" editable="false" />
+
+            <Label id="lbl02" text="Product Name" />
+            <Input id="txt02" value="{ProductName}" editable="true" />
+
+            <Label id="lbl03" text="Supplier ID" />
+            <Input id="txt03" value="{SupplierID}" editable="true" />
+
+            <Label id="lbl04" text="Unit Price" />
+            <Input id="txt04" value="{UnitPrice}" editable="true" />
+
+            <Label id="lbl05" text="Quantity Per Unit" />
+            <Input id="txt05" value="{QuantityPerUnit}" editable="true" />
+
+            <Button id="btnUpdate" text="Save" press="onSavePress" type="Accept" />
+        </VBox>
+    </Page>
+</mvc:View>

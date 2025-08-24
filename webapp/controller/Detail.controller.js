@@ -15,9 +15,17 @@ sap.ui.define([
         _onObjectMatched: function (oEvent) {
             var sProductPath = oEvent.getParameter("arguments").productPath;
             this.getView().bindElement("/" + sProductPath);
+        },
+        
+        onEditPress: function () {
+            var oContext = this.getView().getBindingContext();
+            var sPath = oContext.getPath().substr(1); 
+
+            var oRouter = sap.ui.core.UIComponent.getRouterFor(this);
+            oRouter.navTo("RouteEdit", {
+                productPath: sPath
+            });
         }
-
-
 
     });
 });

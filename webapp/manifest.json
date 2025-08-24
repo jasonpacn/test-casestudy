@@ -98,6 +98,11 @@
           "name": "RouteDetail",
           "pattern": "Detail/{productPath}",
           "target": "Detail"
+        },
+        {
+          "name": "RouteEdit",
+          "pattern": "Edit/{productPath}",
+          "target": "Edit"
         }
       ],
       "targets": {
@@ -111,6 +116,12 @@
           "id": "Detail",
           "name": "Detail",
           "viewName": "Detail",
+          "viewType": "XML"
+        },
+        "Edit": {
+          "id": "Edit",
+          "name": "Edit",
+          "viewName": "Edit",
           "viewType": "XML"
         }
       }
