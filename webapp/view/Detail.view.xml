@@ -1,0 +1,17 @@
+
+<mvc:View controllerName="sapips.training.odata.controller.Detail"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns="sap.m">
+    <Page id="detailPage" title="Product Details">
+        <ObjectHeader
+            id="objH01"
+            title="{ProductName}"
+            number="{UnitPrice}"
+            numberUnit="{QuantityPerUnit}">
+            <attributes>
+                <ObjectAttribute id="obj01" title="Product ID" text="{ProductID}" />
+                <ObjectAttribute id="obj02" title="Supplier ID" text="{SupplierID}" />
+            </attributes>
+        </ObjectHeader>
+    </Page>
+</mvc:View>
